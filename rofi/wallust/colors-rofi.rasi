@@ -1,0 +1,50 @@
+ /* ---- 💫 https://github.com/LinuxBeginnings 💫 ---- */  
+ /* wallust template - colors-rofi */
+
+* {
+active-background: #F5B257;
+active-foreground: #F2F2FB;
+normal-background: #141119;
+normal-foreground: #F2F2FB;
+urgent-background: #DDC6E7;
+urgent-foreground: #F2F2FB;
+
+alternate-active-background: #DA9696;
+alternate-active-foreground: #F2F2FB;
+alternate-normal-background: #141119;
+alternate-normal-foreground: #F2F2FB;
+alternate-urgent-background: #141119;
+alternate-urgent-foreground: #F2F2FB;
+
+selected-active-background: #DDC6E7;
+selected-active-foreground: #F2F2FB;
+selected-normal-background: #DDC6E7;
+selected-normal-foreground: #F2F2FB;
+selected-urgent-background: #DDC6E7;
+selected-urgent-foreground: #F2F2FB;
+
+background-color: #141119;
+background: rgba(0,0,0,0.7);
+foreground: #F2F2FB;
+border-color: #F5B257;
+
+color0: #3B3941;
+color1: #A06924;
+color2: #AA6A6A;
+color3: #A37170;
+color4: #B78641;
+color5: #A695AD;
+color6: #A4A4B7;
+color7: #E4E4F1;
+color8: #A0A0A9;
+color9: #D58C2F;
+color10: #E38D8D;
+color11: #DA9696;
+color12: #F5B257;
+color13: #DDC6E7;
+color14: #DBDAF5;
+color15: #E4E4F1;
+
+
+}
+
