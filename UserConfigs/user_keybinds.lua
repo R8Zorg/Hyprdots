@@ -170,6 +170,9 @@ unbind("CTRL ALT", "P")
 unbind("SUPER", "Print")
 unbind("", "Print")
 
+unbind("ALT_L", "SHIFT_L")
+unbind("SHIFT_L", "ALT_L")
+
 
 -- BIND REGION
 bind("SUPER ALT", "T", exec_cmd("$HOME/.config/hypr/scripts/Dropterminal.sh kitty"), {description = "DropDown terminal"})

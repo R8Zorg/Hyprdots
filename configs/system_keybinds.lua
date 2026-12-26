@@ -543,18 +543,18 @@ bind(
   exec_cmd("$HOME/.config/hypr/scripts/ZshChangeTheme.sh"),
   { description = "change oh-my-zsh theme" }
 )
-bind(
-  "ALT_L",
-  "SHIFT_L",
-  exec_cmd("$HOME/.config/hypr/scripts/KeyboardLayout.sh switch"),
-  { description = "switch keyboard layout globally", locked = true }
-)
-bind(
-  "SHIFT_L",
-  "ALT_L",
-  exec_cmd("$HOME/.config/hypr/scripts/Tak0-Per-Window-Switch.sh"),
-  { description = "switch keyboard layout per-window", locked = true }
-)
+-- bind(
+--   "ALT_L",
+--   "SHIFT_L",
+--   exec_cmd("$HOME/.config/hypr/scripts/KeyboardLayout.sh switch"),
+--   { description = "switch keyboard layout globally", locked = true }
+-- )
+-- bind(
+--   "SHIFT_L",
+--   "ALT_L",
+--   exec_cmd("$HOME/.config/hypr/scripts/Tak0-Per-Window-Switch.sh"),
+--   { description = "switch keyboard layout per-window", locked = true }
+-- )
 bind("SUPER ALT", "C", exec_cmd("$HOME/.config/hypr/UserScripts/RofiCalc.sh"), { description = "calculator" })
 bind(
   "SUPER CTRL",
@@ -880,12 +880,7 @@ bind(
   { description = "screenshot (active window only)" }
 )
 bind("SUPER SHIFT", "left", dispatch("resizeactive", "-50 0"), { description = "resize left (-50)", ["repeat"] = true })
-bind(
-  "SUPER SHIFT",
-  "right",
-  dispatch("resizeactive", "50 0"),
-  { description = "resize right (+50)", ["repeat"] = true }
-)
+bind( "SUPER SHIFT", "right", dispatch("resizeactive", "50 0"), { description = "resize right (+50)", ["repeat"] = true })
 bind("SUPER SHIFT", "up", dispatch("resizeactive", "0 -50"), { description = "resize up (-50)", ["repeat"] = true })
 bind("SUPER SHIFT", "down", dispatch("resizeactive", "0 50"), { description = "resize down (+50)", ["repeat"] = true })
 bind("SUPER CTRL", "left", dispatch("movewindow", "l"), { description = "move window left" })
