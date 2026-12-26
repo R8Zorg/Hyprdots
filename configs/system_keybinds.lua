@@ -543,18 +543,18 @@ bind(
   exec_cmd("$HOME/.config/hypr/scripts/ZshChangeTheme.sh"),
   { description = "change oh-my-zsh theme" }
 )
--- bind(
---   "ALT_L",
---   "SHIFT_L",
---   exec_cmd("$HOME/.config/hypr/scripts/KeyboardLayout.sh switch"),
---   { description = "switch keyboard layout globally", locked = true }
--- )
--- bind(
---   "SHIFT_L",
---   "ALT_L",
---   exec_cmd("$HOME/.config/hypr/scripts/Tak0-Per-Window-Switch.sh"),
---   { description = "switch keyboard layout per-window", locked = true }
--- )
+bind(
+  "ALT_L",
+  "SHIFT_L",
+  exec_cmd("$HOME/.config/hypr/scripts/KeyboardLayout.sh switch"),
+  { description = "switch keyboard layout globally", locked = true }
+)
+bind(
+  "SHIFT_L",
+  "ALT_L",
+  exec_cmd("$HOME/.config/hypr/scripts/Tak0-Per-Window-Switch.sh"),
+  { description = "switch keyboard layout per-window", locked = true }
+)
 bind("SUPER ALT", "C", exec_cmd("$HOME/.config/hypr/UserScripts/RofiCalc.sh"), { description = "calculator" })
 bind(
   "SUPER CTRL",
