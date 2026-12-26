@@ -686,7 +686,7 @@ apply_window_rule({
   match = {
     tag = "browser",
   },
-  opacity = "0.99 0.8",
+  opacity = "1 0.96",
 })
 
 apply_window_rule({
