@@ -116,7 +116,7 @@ elif [[ "$1" == "switch" ]]; then
     echo "Layout change failed." >&2
     exit 1
   else
-    notify-send -u low -i "$notif_icon" " kb_layout: $new_layout${new_variant:+($new_variant)}"
+    notify-send -u low -t 550 -i "$notif_icon" " kb_layout: $new_layout${new_variant:+($new_variant)}"
     echo "Layout change notification sent."
   fi
 else
