@@ -89,17 +89,20 @@ local exec_once = user_startup_helper.exec_once
 
 -- Add custom startup commands:
 local startup_commands = {
-    v2rayn
-    firefox
-    vesktop
+    "Throne",
+    "easyeffects",
+    "vesktop",
+    "firefox",
+    "sleep 4 && Telegram",
   -- "kdeconnect-app",
   -- "blueman-applet",
   -- "$HOME/.config/hypr/UserScripts/RainbowBorders.sh",
 }
 
 local function run_startup_commands()
+  exec_once("noctalia")
   for _, cmd in ipairs(startup_commands) do
-    exec_once(cmd)
+    exec_once("sleep 3 && " .. cmd)
   end
 end
 

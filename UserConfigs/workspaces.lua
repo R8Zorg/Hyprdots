@@ -16,3 +16,10 @@
 --     layout = "dwindle",
 -- })
 -- hl.workspace_rule({ workspace = "1", monitor = "DP-1", layout = "dwindle" })
+-- hl.workspace_rule({ workspace = "4", monitor = "DP-1", layout = "scrolling" })
+-- hl.workspace_rule({ workspace = "3", monitor = "DP-1", layout = "dwindle" })
+-- hl.workspace_rule({ workspace = "5", monitor = "eDP-1", layout = "dwindle" })
+-- hl.workspace_rule({ workspace = "2", monitor = "eDP-1", layout = "dwindle" })
+-- hl.workspace_rule({ workspace = "4", monitor = "eDP-1", layout = "dwindle" })
+-- hl.workspace_rule({ workspace = "2", monitor = "DP-1", layout = "scrolling" })
+hl.workspace_rule({ workspace = "7", monitor = "DP-1", layout = "dwindle" })

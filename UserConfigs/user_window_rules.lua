@@ -139,3 +139,38 @@ local apply_window_rule = user_window_rules_helper.apply_window_rule
 --   float = true,
 --   center = true,
 -- })
+--
+
+
+apply_window_rule({
+ name = "user-Discord-workspace",
+ match = { class = "^([Dd]iscord|[Ww]ebCord|[Vv]esktop)$" },
+ workspace = "3 silent",
+ -- float = true,
+ -- size = {"(monitor_w*0.65)", "(monitor_h*0.65)"},
+})
+apply_window_rule({
+ name = "user-Telegram-workspace",
+ match = { class = ".*telegram.*" },
+ workspace = "3 silent",
+})
+
+
+apply_window_rule({
+ name = "user-Throne-workspace",
+ match = { class = "^(Throne)$" },
+ workspace = "7 silent",
+})
+
+apply_window_rule({
+ name = "user-easy-effects-workspace",
+ match = { class = ".*easyeffects$" },
+ workspace = "9 silent",
+ float = true,
+})
+
+apply_window_rule({
+ name = "user-firefox-workspace",
+ match = { class = "firefox" },
+ workspace = "1",
+})

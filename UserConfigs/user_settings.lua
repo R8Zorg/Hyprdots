@@ -12,11 +12,12 @@ hl.config({
     kb_layout = "us,ru",
     kb_variant = "",
     kb_model = "pc104",
-    kb_options = "grp:alt_shift_toggle",
+    -- kb_options = "grp:alt_shift_toggle",
     kb_rules = "",
     repeat_rate = 50,
     repeat_delay = 300,
     sensitivity = 0,
+    force_no_accel = true,
     numlock_by_default = true,
     left_handed = false,
     follow_mouse = 1,
@@ -41,6 +42,9 @@ hl.config({
       no_warps = true,
       warp_on_change_workspace = 0,
   },
+  -- general = {
+  --     layout = "dwindle"
+  -- }
 })
 
 -- Example:
