@@ -254,9 +254,18 @@ local function dispatch(name, args)
       hl.dispatch(window_api.resize())
     end
   end
-  if name == "resizeactive" then
-    return raw_dispatch_cmd("resizeactive " .. args)
-  end
+if name == "resizeactive" and window_api.resize then
+    local x, y = args:match("^(%-?%d+)%s+(%-?%d+)$")
+    if x and y then
+        return function()
+            hl.dispatch(window_api.resize({
+                x = tonumber(x) or 0,
+                y = tonumber(y) or 0,
+                relative = true
+            }))
+        end
+    end
+end
   if args ~= "" then
     return raw_dispatch_cmd(name .. " " .. args)
   end
