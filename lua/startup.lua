@@ -42,7 +42,8 @@ end
 -- Prefer lifecycle-hook orchestration for clarity while keeping exec_once
 -- reliability semantics for real-world startup behavior.
 local startup_commands = {
-  "sleep 1; $HOME/.config/hypr/scripts/ApplyThemeMode.sh && $HOME/.config/hypr/scripts/WallpaperDaemon.sh && $HOME/.config/hypr/scripts/WaybarStartup.sh",
+  -- "sleep 1; $HOME/.config/hypr/scripts/ApplyThemeMode.sh && $HOME/.config/hypr/scripts/WallpaperDaemon.sh && $HOME/.config/hypr/scripts/WaybarStartup.sh",
+  "sleep 1; $HOME/.config/hypr/scripts/ApplyThemeMode.sh && $HOME/.config/hypr/scripts/WallpaperDaemon.sh",
   "$HOME/.config/hypr/initial-boot.sh",
   "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP WEATHER_UNITS",
   "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP WEATHER_UNITS",
@@ -50,17 +51,18 @@ local startup_commands = {
   "nm-applet",
   -- nm-tray now optional for ubuntu
   -- "nm-tray",
-  "systemctl --user start swaync.service || swaync",
+  -- "systemctl --user start swaync.service || swaync",
   scriptsDir .. "/PortalHyprland.sh",
   'qs --log-rules "qt.qpa.wayland.textinput.warning=false" -c overview',
   'qs --log-rules "qt.qpa.wayland.textinput.warning=false" -p $HOME/.config/quickshell/qs-hyprview',
-  "hypridle",
+  -- "hypridle",
   scriptsDir .. "/LuaAutoReload.sh",
   scriptsDir .. "/Hyprsunset.sh init",
   -- NOTE: Dropterminal is currently certified only with kitty. Not all terminals behave correctly as a dropdown.
-  scriptsDir .. "/Dropterminal.sh --startup kitty",
+  -- scriptsDir .. "/Dropterminal.sh --startup kitty",
   "wl-paste --type text --watch cliphist store",
   "wl-paste --type image --watch cliphist store",
+  -- scriptsDir .. "/KeyboardLayoutWatcher.sh",
 }
 
 local function run_startup_commands()
